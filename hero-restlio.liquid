@@ -1,0 +1,65 @@
+<style>
+  /* Vynútenie tmavej témy pre túto sekciu */
+  .shopify-section-hero-restlio {
+    background: var(--navy) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  #hero {
+    background: var(--navy);
+    color: var(--cream);
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold2) 100%) !important;
+    color: var(--navy) !important;
+    border: none !important;
+  }
+  .hero-headline em {
+    color: var(--gold) !important;
+  }
+</style>
+
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-moon"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal visible">
+        <span class="hero-line"></span>
+        <span class="hero-eyebrow-text">Sleep Science, Finally Applied</span>
+      </div>
+      <h1 class="hero-headline reveal visible reveal-delay-1">
+        Turn off your mind.
+        <em>Sleep deeper.</em>
+      </h1>
+      <p class="hero-sub reveal visible reveal-delay-2">
+        Designed for people who <strong>can't stop thinking at night.</strong>
+        Experience calm, deep sleep — without pills, without frustration.
+      </p>
+      <div class="hero-actions reveal visible reveal-delay-3">
+        <a href="#offer" class="btn-primary">
+          Get Better Sleep Tonight
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#how" class="btn-ghost" style="color: var(--cream); text-decoration: none; display: flex; align-items: center; gap: 8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+          How it works
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Restlio",
+  "tag": "section",
+  "class": "shopify-section-hero-restlio",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Hero Restlio"
+    }
+  ]
+}
+{% endschema %}
